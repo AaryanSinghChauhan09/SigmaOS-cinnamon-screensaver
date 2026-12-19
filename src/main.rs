@@ -3,6 +3,8 @@
 //! Commands: add <name> <path> | list | get <name> | count | stats
 //! Store: --store PATH | $SIGMAOS_CINNAMON_SCREENSAVER_STORE | $XDG_STATE_HOME/sigmaos/cinnamon-screensaver.tsv
 
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use sigmaos_cinnamon_screensaver::AssetRegistry;
 use std::io::Write;
 use std::path::PathBuf;
