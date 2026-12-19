@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cinnamon-screensaver-maintenance
-description: Maintain SigmaOS-cinnamon-screensaver (system): Cinnamon screensaver component for SigmaOS
+description: "Maintain SigmaOS-cinnamon-screensaver (system): Cinnamon screensaver component for SigmaOS"
 ---
 
 # SigmaOS-cinnamon-screensaver Maintenance & Parity Skill
