@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-cinnamon-screensaver
 
 ## Build & Test
 
