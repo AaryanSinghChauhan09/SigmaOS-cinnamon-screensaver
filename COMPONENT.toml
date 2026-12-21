@@ -7,7 +7,7 @@ description = "Cinnamon screensaver/lock component port"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cinnamon-screensaver"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
