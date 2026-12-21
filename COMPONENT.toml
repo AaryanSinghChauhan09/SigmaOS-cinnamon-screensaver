@@ -3,7 +3,7 @@ name = "SigmaOS-cinnamon-screensaver"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Cinnamon screensaver component for SigmaOS"
+description = "Cinnamon screensaver/lock component port"
 upstream = []
 
 [contract]
