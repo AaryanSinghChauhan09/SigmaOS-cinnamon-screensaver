@@ -4,7 +4,7 @@ Cinnamon screensaver component for SigmaOS
 
 ## Overview
 
-`SigmaOS-cinnamon-screensaver` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-cinnamon-screensaver` — Cinnamon screensaver/lock component port. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
