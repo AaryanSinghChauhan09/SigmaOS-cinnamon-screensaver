@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-screensaver Component Wiki
 
-Cinnamon screensaver component for SigmaOS
+Cinnamon screensaver/lock component port
 
 ## Component contract
 
