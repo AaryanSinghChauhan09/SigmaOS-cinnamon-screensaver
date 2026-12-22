@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Cinnamon screensaver component for SigmaOS
+- **Description:** Cinnamon screensaver/lock component port
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cinnamon-screensaver` · Version `0.1.0` · Kind `screensaver` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-screensaver
 
-- **Description:** Cinnamon screensaver component for SigmaOS
+- **Description:** Cinnamon screensaver/lock component port
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~329 non-empty LOC
 - **Tests:** `tests/` present
