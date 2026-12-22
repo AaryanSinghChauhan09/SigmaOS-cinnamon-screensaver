@@ -4,7 +4,7 @@ Cinnamon screensaver/lock component port
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cinnamon-screensaver`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
