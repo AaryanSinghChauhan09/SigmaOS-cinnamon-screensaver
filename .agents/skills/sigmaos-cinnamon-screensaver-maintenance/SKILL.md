@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-cinnamon-screensaver` code, tests, ma
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-cinnamon-screensaver" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
