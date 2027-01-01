@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Cinnamon screensaver/lock component port
- Cinnamon screensaver/lock component port
+ SigmaOS component: Cinnamon screensaver/lock component port
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
