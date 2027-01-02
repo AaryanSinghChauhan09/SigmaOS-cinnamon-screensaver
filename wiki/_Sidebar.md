@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cinnamon-screensaver_Wiki](cinnamon-screensaver_Wiki.md) — SigmaOS-cinnamon-screensaver Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cinnamon-screensaver — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-cinnamon-screensaver — Regression Matrix
 - [SIGMAOS-CINNAMON-SCREENSAVER_Wiki](SIGMAOS-CINNAMON-SCREENSAVER_Wiki.md) — SigmaOS-SigmaOS-cinnamon-screensaver Component Wiki
 
